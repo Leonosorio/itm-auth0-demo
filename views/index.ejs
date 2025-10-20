@@ -1,0 +1,11 @@
+
+<section class="card">
+  <h2>Bienvenido</h2>
+  <% if (user) { %>
+    <p>Sesión iniciada como <strong><%= user.name || user.email %></strong>.</p>
+    <p>Ir a <a href="/profile">Perfil</a> o <a href="/account">Mis datos</a>.</p>
+  <% } else { %>
+    <p>Para continuar, inicia sesión.</p>
+    <a class="btn" href="/login">Ingresar con Auth0</a>
+  <% } %>
+</section>

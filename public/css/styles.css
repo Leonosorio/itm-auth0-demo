@@ -1,0 +1,16 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+body { margin: 0; background: #0f172a; color: #e2e8f0; }
+header, footer { padding: 1rem 1.25rem; background:#111827; display:flex; align-items:center; justify-content:space-between; }
+header h1 { font-size: 1.1rem; margin: 0; }
+nav a { color:#93c5fd; margin-right: 0.75rem; text-decoration:none; }
+nav a:hover { text-decoration: underline; }
+main { padding: 1.25rem; max-width: 900px; margin: 0 auto; }
+.card { background:#0b1220; border:1px solid #1f2937; border-radius: 12px; padding: 1rem; }
+.btn { display:inline-block; padding:0.6rem 1rem; background:#2563eb; color:white; border-radius:8px; text-decoration:none; border:none; cursor:pointer; }
+.btn:hover { filter: brightness(1.1); }
+label { display:block; margin: 0.5rem 0; }
+input { width:100%; padding:0.5rem; border-radius:8px; border:1px solid #334155; background:#0a0f1c; color:#e2e8f0; }
+.alert { padding:0.6rem 0.75rem; border-radius:8px; margin-bottom:0.75rem; }
+.alert.success { background:#064e3b; }
+.alert.error { background:#7f1d1d; }
+footer { color:#94a3b8; }

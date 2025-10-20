@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+ <title><%= (typeof title !== 'undefined' && title) ? title : 'ITM · Auth0' %></title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ITM · Auth0 Demo</h1>
+    <nav>
+      <a href="/">Inicio</a>
+      <% if (user) { %>
+        <a href="/profile">Perfil</a>
+        <a href="/account">Mis datos</a>
+        <a href="/logout">Salir</a>
+      <% } else { %>
+        <a href="/login">Ingresar</a>
+      <% } %>
+    </nav>
+  </header>
+  <main>
+    <%- body %>
+  </main>
+  <footer>
+    <small>Aplicaciones y Servicios Web · Guía 3</small>
+  </footer>
+</body>
+</html>
